@@ -251,6 +251,46 @@
     // from: @offchainlabs/l1-l3-teleport-contracts>@arbitrum/token-bridge-contracts>@arbitrum/nitro-contracts>sol2uml>convert-svg-to-png>convert-svg-core>puppeteer>extract-zip
     "GHSA-jmr9-qjv8-65gv",
 
+    // css-what (dev-only)
+    // https://github.com/advisories/GHSA-2xp8-p559-r942
+    // css-what deeply nested selectors overflow the parser call stack
+    // Fixed only in css-what >=8.1.0, which is ESM-only; cheerio-select and css-select require ^6.1.0 from CommonJS. Only reached through sol2uml, which the SDK never runs
+    // from: @offchainlabs/l1-l3-teleport-contracts>@arbitrum/nitro-contracts>sol2uml>convert-svg-to-png>convert-svg-core>cheerio>cheerio-select>css-what
+    // from: @offchainlabs/l1-l3-teleport-contracts>@arbitrum/nitro-contracts>sol2uml>convert-svg-to-png>convert-svg-core>cheerio>cheerio-select>css-select>css-what
+    // from: @offchainlabs/l1-l3-teleport-contracts>@arbitrum/token-bridge-contracts>@arbitrum/nitro-contracts>sol2uml>convert-svg-to-png>convert-svg-core>cheerio>cheerio-select>css-select>css-what
+    "GHSA-2xp8-p559-r942",
+    // https://github.com/advisories/GHSA-4x64-245j-54h4
+    // css-what accepts and re-emits raw CSS structural delimiters in selectors
+    // Fixed only in css-what >=8.1.0, which is ESM-only; cheerio-select and css-select require ^6.1.0 from CommonJS. Only reached through sol2uml, which the SDK never runs
+    // from: @offchainlabs/l1-l3-teleport-contracts>@arbitrum/nitro-contracts>sol2uml>convert-svg-to-png>convert-svg-core>cheerio>cheerio-select>css-what
+    // from: @offchainlabs/l1-l3-teleport-contracts>@arbitrum/nitro-contracts>sol2uml>convert-svg-to-png>convert-svg-core>cheerio>cheerio-select>css-select>css-what
+    // from: @offchainlabs/l1-l3-teleport-contracts>@arbitrum/token-bridge-contracts>@arbitrum/nitro-contracts>sol2uml>convert-svg-to-png>convert-svg-core>cheerio>cheerio-select>css-select>css-what
+    "GHSA-4x64-245j-54h4",
+    // https://github.com/advisories/GHSA-9j36-46c5-8qff
+    // css-what serializing deeply nested selector ASTs exhausts the call stack
+    // Fixed only in css-what >=8.1.0, which is ESM-only; cheerio-select and css-select require ^6.1.0 from CommonJS. Only reached through sol2uml, which the SDK never runs
+    // from: @offchainlabs/l1-l3-teleport-contracts>@arbitrum/nitro-contracts>sol2uml>convert-svg-to-png>convert-svg-core>cheerio>cheerio-select>css-what
+    // from: @offchainlabs/l1-l3-teleport-contracts>@arbitrum/nitro-contracts>sol2uml>convert-svg-to-png>convert-svg-core>cheerio>cheerio-select>css-select>css-what
+    // from: @offchainlabs/l1-l3-teleport-contracts>@arbitrum/token-bridge-contracts>@arbitrum/nitro-contracts>sol2uml>convert-svg-to-png>convert-svg-core>cheerio>cheerio-select>css-select>css-what
+    "GHSA-9j36-46c5-8qff",
+
+    // glob (dev-only)
+    // https://github.com/advisories/GHSA-c6wh-w8c3-cv3g
+    // glob absolute `ignore` pattern bypassed when the `root`/`cwd` path contains braces
+    // Fixed only in glob >=14.0.6; mocha, nyc, rimraf and convert-svg-core pin glob 7.x/8.x, whose callback API glob 14 removed
+    // from: mocha>glob
+    // from: hardhat>mocha>glob
+    // from: nyc>glob
+    // from: nyc>rimraf>glob
+    // from: @arbitrum/nitro-contracts>patch-package>rimraf>glob
+    // from: @arbitrum/token-bridge-contracts>@arbitrum/nitro-contracts>patch-package>rimraf>glob
+    // from: @offchainlabs/l1-l3-teleport-contracts>@arbitrum/token-bridge-contracts>@arbitrum/nitro-contracts>patch-package>rimraf>glob
+    // from: @offchainlabs/l1-l3-teleport-contracts>@arbitrum/nitro-contracts>sol2uml>convert-svg-to-png>convert-svg-core>glob
+    // from: @offchainlabs/l1-l3-teleport-contracts>@arbitrum/token-bridge-contracts>@arbitrum/nitro-contracts>sol2uml>convert-svg-to-png>convert-svg-core>glob
+    // from: @offchainlabs/l1-l3-teleport-contracts>@arbitrum/nitro-contracts>sol2uml>convert-svg-to-png>convert-svg-core>puppeteer>rimraf>glob
+    // from: @offchainlabs/l1-l3-teleport-contracts>@arbitrum/token-bridge-contracts>@arbitrum/nitro-contracts>sol2uml>convert-svg-to-png>convert-svg-core>puppeteer>rimraf>glob
+    "GHSA-c6wh-w8c3-cv3g",
+
 
     // @babel/core (dev-only)
     // https://github.com/advisories/GHSA-4x5r-pxfx-6jf8
